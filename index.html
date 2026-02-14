@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Xcord v6.0.0</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+            color: white;
+            text-align: center;
+        }
+        .container {
+            padding: 80px 20px;
+        }
+        h1 {
+            font-size: 48px;
+            margin-bottom: 10px;
+        }
+        .version {
+            color: #b084ff;
+            font-size: 18px;
+            margin-bottom: 30px;
+        }
+        .download-btn {
+            background: linear-gradient(90deg, #7b2ff7, #f107a3);
+            border: none;
+            padding: 18px 40px;
+            font-size: 20px;
+            color: white;
+            border-radius: 12px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        .download-btn:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 20px #a855f7;
+        }
+        .info {
+            margin-top: 25px;
+            font-size: 16px;
+            color: #ccc;
+        }
+        .badge {
+            margin-top: 20px;
+            display: inline-block;
+            padding: 8px 15px;
+            background: #1f1f1f;
+            border-radius: 8px;
+            border: 1px solid #7b2ff7;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>XCORD</h1>
+        <div class="version">Version v6.0.0</div>
+        
+        <a href="XcordSetup.exe" download>
+            <button class="download-btn">Download for Windows</button>
+        </a>
+
+        <div class="info">
+            File Size: 0.14 MB<br>
+            Supported: Windows 10 / Windows 11
+        </div>
+
+        <div class="badge">
+            🔒 Secure Direct Download
+        </div>
+    </div>
+
+    <script>
+        const platform = navigator.platform.toLowerCase();
+        if (!platform.includes("win")) {
+            alert("Xcord is currently supported on Windows 10/11 only.");
+        }
+    </script>
+</body>
+</html>
